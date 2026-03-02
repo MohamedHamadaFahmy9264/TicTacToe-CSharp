@@ -1,0 +1,14 @@
+D:\Projects\Tic Tac Toe C#\bin\Debug\net10.0\Tic Tac Toe C#.exe
+D:\Projects\Tic Tac Toe C#\bin\Debug\net10.0\Tic Tac Toe C#.deps.json
+D:\Projects\Tic Tac Toe C#\bin\Debug\net10.0\Tic Tac Toe C#.runtimeconfig.json
+D:\Projects\Tic Tac Toe C#\bin\Debug\net10.0\Tic Tac Toe C#.dll
+D:\Projects\Tic Tac Toe C#\bin\Debug\net10.0\Tic Tac Toe C#.pdb
+D:\Projects\Tic Tac Toe C#\obj\Debug\net10.0\Tic Tac Toe C#.GeneratedMSBuildEditorConfig.editorconfig
+D:\Projects\Tic Tac Toe C#\obj\Debug\net10.0\Tic Tac Toe C#.AssemblyInfoInputs.cache
+D:\Projects\Tic Tac Toe C#\obj\Debug\net10.0\Tic Tac Toe C#.AssemblyInfo.cs
+D:\Projects\Tic Tac Toe C#\obj\Debug\net10.0\Tic Tac Toe C#.csproj.CoreCompileInputs.cache
+D:\Projects\Tic Tac Toe C#\obj\Debug\net10.0\Tic Tac Toe C#.dll
+D:\Projects\Tic Tac Toe C#\obj\Debug\net10.0\refint\Tic Tac Toe C#.dll
+D:\Projects\Tic Tac Toe C#\obj\Debug\net10.0\Tic Tac Toe C#.pdb
+D:\Projects\Tic Tac Toe C#\obj\Debug\net10.0\Tic Tac Toe C#.genruntimeconfig.cache
+D:\Projects\Tic Tac Toe C#\obj\Debug\net10.0\ref\Tic Tac Toe C#.dll

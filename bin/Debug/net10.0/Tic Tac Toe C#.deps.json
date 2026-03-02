@@ -1,0 +1,23 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v10.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v10.0": {
+      "Tic Tac Toe C#/1.0.0": {
+        "runtime": {
+          "Tic Tac Toe C#.dll": {}
+        }
+      }
+    }
+  },
+  "libraries": {
+    "Tic Tac Toe C#/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    }
+  }
+}
